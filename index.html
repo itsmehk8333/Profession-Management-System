@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Employee Manager</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <h2>New Employees</h2>
+
+    <div class="card form-card">
+      <div class="form-row">
+        <label>Enter Name</label>
+        <input type="text" id="nameInput" placeholder="Name" />
+      </div>
+
+      <div class="form-row">
+        <label>Enter Profession</label>
+        <input type="text" id="professionInput" placeholder="Profession" />
+      </div>
+
+      <div class="form-row">
+        <label>Enter Age</label>
+        <input type="number" id="ageInput" placeholder="Age" min="0" />
+      </div>
+
+      <div class="form-actions">
+        <button id="addBtn" class="btn">Add User</button>
+      </div>
+
+      <p id="errorMsg" class="msg error" role="alert" aria-live="polite"></p>
+      <p id="successMsg" class="msg success" role="status" aria-live="polite"></p>
+    </div>
+
+    <h3>Added Employees</h3>
+    <p id="summary">You have 0 Employees.</p>
+
+    <div id="listContainer" class="list"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
